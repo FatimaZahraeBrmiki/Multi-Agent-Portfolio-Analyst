@@ -1,0 +1,22 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets et configuration locale
+.env
+.streamlit/secrets.toml
+
+# Rapports générés et imports utilisateurs
+reports/*.md
+reports/*.pdf
+reports/*.json
+data/uploads/
+
+# Outils / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

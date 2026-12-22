@@ -1,0 +1,66 @@
+[
+  {
+    "symbol": "AAPL",
+    "sector": "Technology",
+    "quantity": 13,
+    "purchase_price": 1202.57,
+    "total_invested": 15633.41,
+    "purchase_date": "2022-03-12"
+  },
+  {
+    "symbol": "MSFT",
+    "sector": "Technology",
+    "quantity": 10,
+    "purchase_price": 280.0,
+    "total_invested": 2800.0,
+    "purchase_date": "2023-01-20"
+  },
+  {
+    "symbol": "JPM",
+    "sector": "Financials",
+    "quantity": 25,
+    "purchase_price": 135.5,
+    "total_invested": 3387.5,
+    "purchase_date": "2022-11-08"
+  },
+  {
+    "symbol": "XOM",
+    "sector": "Energy",
+    "quantity": 30,
+    "purchase_price": 88.25,
+    "total_invested": 2647.5,
+    "purchase_date": "2023-05-17"
+  },
+  {
+    "symbol": "JNJ",
+    "sector": "Healthcare",
+    "quantity": 15,
+    "purchase_price": 160.0,
+    "total_invested": 2400.0,
+    "purchase_date": "2021-09-14"
+  },
+  {
+    "symbol": "KO",
+    "sector": "Consumer Staples",
+    "quantity": 40,
+    "purchase_price": 54.3,
+    "total_invested": 2172.0,
+    "purchase_date": "2023-08-02"
+  },
+  {
+    "symbol": "CAT",
+    "sector": "Industrials",
+    "quantity": 8,
+    "purchase_price": 225.0,
+    "total_invested": 1800.0,
+    "purchase_date": "2024-02-15"
+  },
+  {
+    "symbol": "NEE",
+    "sector": "Utilities",
+    "quantity": 20,
+    "purchase_price": 70.0,
+    "total_invested": 1400.0,
+    "purchase_date": "2023-10-10"
+  }
+]
